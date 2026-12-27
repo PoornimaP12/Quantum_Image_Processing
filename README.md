@@ -91,7 +91,7 @@ $$|I\rangle = \frac{1}{2^n} \sum_{Y=0}^{2^n-1} \sum_{X=0}^{2^n-1} \bigotimes_{k=
 ## Architecture
 
 ```text
-Quantum-Image-Processing/
+Quantum_Image_Processing/
 ├── app.py                          # Interactive Streamlit workbench (5 tabs)
 ├── requirements.txt                # Runtime & testing dependencies
 ├── .gitignore                      # Excludes venvs, caches, secrets, large dumps
@@ -133,8 +133,8 @@ flowchart LR
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/PoornimaP12/Quantum-Image-Processing.git
-   cd Quantum-Image-Processing
+   git clone https://github.com/PoornimaP12/Quantum_Image_Processing.git
+   cd Quantum_Image_Processing
    ```
 
 2. **Create and activate a Python virtual environment (Python 3.10+ recommended):**
