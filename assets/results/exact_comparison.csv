@@ -1,0 +1,6 @@
+sample,size,frqi_qubits,frqi_gates,frqi_exact_mse,neqr_qubits,neqr_gates,neqr_exact_mse
+Cross,8×8,7,70,0.0,14,218,0.0
+Diagonal gradient,8×8,7,69,0.0,14,238,0.0
+Checkerboard,8×8,7,70,0.0,14,294,0.0
+Concentric rings,8×8,7,70,0.0,14,294,0.0
+Asymmetric L,8×8,7,70,0.0,14,270,0.0
